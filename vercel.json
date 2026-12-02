@@ -1,0 +1,19 @@
+{
+  "redirects": [
+    {
+      "source": "/member-sign-in/sign-up-1",
+      "destination": "https://payhip.com/auth/login",
+      "permanent": true
+    },
+    {
+      "source": "/member-sign-in%2Fsign-up-1",
+      "destination": "https://payhip.com/auth/login",
+      "permanent": true
+    },
+    {
+      "source": "/member-sign-in",
+      "destination": "https://payhip.com/auth/login",
+      "permanent": true
+    }
+  ]
+}
